@@ -1,0 +1,63 @@
++ buck2 run @mode/opt -c fbcode.enable_gpu_sections=true -m ovr_config//triton:legacy //hammer/ops/benchmarks:ragged_hstu_attention_bench -- --bench-backward=False --has-attn-bias=True
+// -----// IR Dump Before Inliner (inline) ('builtin.module' operation) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @zeros____0cconstexpr__constexpr_64_, constexpr_64____1cconstexpr_fp32_) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @zeros____0cconstexpr__constexpr_64_, constexpr_32____1cconstexpr_fp32_) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @get_use_rtz____) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @_ragged_hstu_attn_fwd_one_block__i32_i32_i32S64S_i32S32S_u1S64S_u1S32S_bf16S64_64S_Pbf16S64_32S_Pbf16S32_64S_i32_Pi64S32S_i64S64S_Pfp32_Pfp32_fp32_fp32_i32_i32_i32_fp32_fp32_i32_i32_i32__18cconstexpr_None__22cconstexpr_None__26cconstexpr_lower_triangular__27cconstexpr_True__28cconstexpr_sqrt__29cconstexpr_fused__30cconstexpr_True__31cconstexpr_True__32cconstexpr_False__33cconstexpr_True__34cconstexpr_False__35cconstexpr_False__36cconstexpr_False__37cconstexpr_False__38cconstexpr_True__39cconstexpr_64__40cconstexpr_32_) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @_ragged_hstu_attn_fwd_one_block__i32_i32_i32S64S_i32S32S_u1S64S_u1S32S_bf16S64_64S_Pbf16S64_32S_Pbf16S32_64S_i32_Pi64S32S_i64S64S_Pfp32_Pfp32_fp32_fp32_i32_i32_i32_fp32_fp32_i32_i32_i32__18cconstexpr_None__22cconstexpr_None__26cconstexpr_lower_triangular__27cconstexpr_True__28cconstexpr_sqrt__29cconstexpr_fused__30cconstexpr_True__31cconstexpr_True__32cconstexpr_False__33cconstexpr_True__34cconstexpr_False__35cconstexpr_False__36cconstexpr_False__37cconstexpr_False__38cconstexpr_True__39cconstexpr_64__40cconstexpr_32_) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @_ragged_hstu_attn_fwd_compute__Pbf16_Pbf16_Pbf16_Pi64_Pi64_Pfp32_Pfp32_Pi32_Pbf16_i32_i32_i32_i32_i32_i32_i32_i32_i32_fp32_i32_i32_i32_i32_i32_i32_i32_i32_fp32_fp32_i32_i32_i32_i32_i32_i32__7cconstexpr_None__8cconstexpr_None__9cconstexpr_None__11cconstexpr_None__30cconstexpr_None__40cconstexpr_lower_triangular__41cconstexpr_True__42cconstexpr_sqrt__43cconstexpr_fused__44cconstexpr_none__45cconstexpr_True__46cconstexpr_True__47cconstexpr_False__48cconstexpr_True__49cconstexpr_False__50cconstexpr_True__51cconstexpr_64__52cconstexpr_64__53cconstexpr_64__54cconstexpr_32__55cconstexpr_False__56cconstexpr_False__57cconstexpr_False_) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @_ragged_hstu_attn_fwd_compute__Pbf16_Pbf16_Pbf16_Pi64_Pi64_Pfp32_Pfp32_Pi32_Pbf16_i32_i32_i32_i32_i32_i32_i32_i32_i32_fp32_i32_i32_i32_i32_i32_i32_i32_i32_fp32_fp32_i32_i32_i32_i32_i32_i32__7cconstexpr_None__8cconstexpr_None__9cconstexpr_None__11cconstexpr_None__30cconstexpr_None__40cconstexpr_lower_triangular__41cconstexpr_True__42cconstexpr_sqrt__43cconstexpr_fused__44cconstexpr_none__45cconstexpr_True__46cconstexpr_True__47cconstexpr_False__48cconstexpr_True__49cconstexpr_False__50cconstexpr_True__51cconstexpr_64__52cconstexpr_64__53cconstexpr_64__54cconstexpr_32__55cconstexpr_False__56cconstexpr_False__57cconstexpr_False_) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @_ragged_hstu_attn_fwd) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('tt.func' operation: @_ragged_hstu_attn_fwd) //----- //
+// -----// IR Dump Before TritonRewriteTensorPointer (triton-rewrite-tensor-pointer) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonCombineOps (triton-combine) ('builtin.module' operation) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonReorderBroadcast (triton-reorder-broadcast) ('builtin.module' operation) //----- //
+// -----// IR Dump Before CSE (cse) ('builtin.module' operation) //----- //
+// -----// IR Dump Before LoopInvariantCodeMotion (loop-invariant-code-motion) ('builtin.module' operation) //----- //
+// -----// IR Dump Before SymbolDCE (symbol-dce) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonLoopUnroll (triton-loop-unroll) ('builtin.module' operation) //----- //
+// -----// IR Dump Before ConvertTritonToTritonGPU (convert-triton-to-tritongpu) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUCoalesce (tritongpu-coalesce) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUF32DotTC (tritongpu-F32DotTC) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUPlanCTAPass (triton-nvidia-gpu-plan-cta) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPURemoveLayoutConversions (tritongpu-remove-layout-conversions) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUOptimizeThreadLocality (tritongpu-optimize-thread-locality) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUAccelerateMatmul (tritongpu-accelerate-matmul) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPURemoveLayoutConversions (tritongpu-remove-layout-conversions) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUOptimizeDotOperands (tritongpu-optimize-dot-operands) ('builtin.module' operation) //----- //
+// -----// IR Dump Before CSE (cse) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUOptimizeAccumulatorInit (tritongpu-optimize-accumulator-init) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUCombineTensorSelectAndIf (tritongpu-combine-tensor-select-and-if) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUWSTaskPartition (tritongpu-warp-spec-task-partition) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUTaskIdPropagate (triton-gpu-taskid-propagate) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUWSDataPartition (tritongpu-warp-spec-data-partition) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUWSCodePartition (tritongpu-warp-spec-code-partition) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUPipeline (tritongpu-pipeline) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUPingPongSync (tritongpu-ping-pong-sync) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUWSLowering (tritongpu-warp-spec-lowering) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUPrefetch (tritongpu-prefetch) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUOptimizeDotOperands (tritongpu-optimize-dot-operands) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPURemoveLayoutConversions (tritongpu-remove-layout-conversions) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUReduceDataDuplication (tritongpu-reduce-data-duplication) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUReorderInstructions (tritongpu-reorder-instructions) ('builtin.module' operation) //----- //
+// -----// IR Dump Before CSE (cse) ('builtin.module' operation) //----- //
+// -----// IR Dump Before SymbolDCE (symbol-dce) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUFenceInsertion (triton-nvidia-gpu-fence-insertion) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonNvidiaGPUTMALoweringPass (triton-nvidia-tma-lowering) ('builtin.module' operation) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUWSCanonicalization (tritongpu-warp-spec-canonicalization) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPURemoveLayoutConversions (tritongpu-remove-layout-conversions) ('builtin.module' operation) //----- //
+// -----// IR Dump Before DecomposeUnsupportedNVIDIAConversions (decompose-unsupported-nvidia-conversions) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUCombineTensorSelectAndIf (tritongpu-combine-tensor-select-and-if) ('builtin.module' operation) //----- //
+// -----// IR Dump Before SCFToControlFlow (convert-scf-to-cf) ('builtin.module' operation) //----- //
+// -----// IR Dump Before ConvertIndexToLLVMPass (convert-index-to-llvm) ('builtin.module' operation) //----- //
+// -----// IR Dump Before AllocateSharedMemory (allocate-shared-memory) ('builtin.module' operation) //----- //
+// -----// IR Dump Before TritonGPUProtonLowering (tritongpu-proton-lowering) ('builtin.module' operation) //----- //
+// -----// IR Dump Before ConvertTritonGPUToLLVM (convert-triton-gpu-to-llvm) ('builtin.module' operation) //----- //
+// -----// IR Dump Before ConvertNVGPUToLLVM (convert-nv-gpu-to-llvm) ('builtin.module' operation) //----- //
+// -----// IR Dump Before ArithToLLVMConversionPass (convert-arith-to-llvm) ('builtin.module' operation) //----- //
+// -----// IR Dump Before Canonicalizer (canonicalize) ('builtin.module' operation) //----- //
+// -----// IR Dump Before CSE (cse) ('builtin.module' operation) //----- //
+// -----// IR Dump Before SymbolDCE (symbol-dce) ('builtin.module' operation) //----- //
+// -----// IR Dump Before LLVMDIScope (enable-line-info) ('builtin.module' operation) //----- //
